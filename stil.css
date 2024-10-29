@@ -1,0 +1,76 @@
+@import url(http://fonts.googleapis.com/css?family=Gabriela);
+
+/*Stil za tijelo*/
+body {
+    color: black; /* Boja teksta */
+    background-color: #a7a09a;
+    margin: 0; /* Uklanja podrazumijevane margine */
+}
+
+/* Uklanja podrazumijevane margine za naslove */
+h1, h2 {
+    margin: 0; 
+}
+
+/* Stilizacija okvira */
+#okvir {
+    width: 1000px; /* Fiksna širina okvira */
+    margin: 0 auto; /* Centriranje okvira */
+    background-color: #99c; 
+}
+
+/* Stilizacija zaglavlja */
+#zaglavlje {
+    width: 993px; 
+    font-family: 'Gabriela';
+    color: green;
+    font-size: 42pt; 
+    background-color: #ddd;
+    padding-bottom: 5pt;
+    padding-left: 5pt;
+}
+
+/* Stilizacija menija */
+#meni {
+    background-color: #c99; 
+    padding: 1%;
+    font-size: 15pt;
+}
+
+#meni ul {
+    list-style-type: none; /* Uklanja oznake lista */
+    padding: 0; 
+    margin: 0; 
+}
+
+#meni li {
+    display: inline; /* Prikazuje stavke menija u liniji */
+    margin-right: 10px; /* Razmak između stavki menija */
+}
+
+/* Stilizacija glavnog dijela */
+#glavni {
+    background-color: #9c9; 
+    padding: 10px; 
+    float: left; /* Plutanje lijevo */
+    width: 70%; /* Širina glavnog dijela */
+}
+
+/* Stilizacija desnog dijela */
+#desno {
+    background-color: #c9c; 
+    padding: 10px;
+    float: right; /* Plutanje desno */
+    width: 26%; /* Fiksna širina desnog dijela */
+}
+
+/* Stilizacija podnožja */
+#podnozje {
+    background-color: #cc9; 
+    clear: both; /* Upravlja plutanjem */
+    margin: 0;
+    padding-bottom: 0pt;
+    padding-top: 0pt;
+    padding-left: 5pt;
+    font-size: 15pt;
+}
