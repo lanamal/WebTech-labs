@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Prompt Test</title>
+</head>
+<body>
+    <script>
+        //Prompt za unos teksta
+        let tekst = prompt("Unesite neki tekst:", "Ovdje unesite tekst");
+
+        if (tekst != null && tekst != "") {
+            //Obrtanje
+            let obrnutiTekst = tekst.split("").reverse().join("");
+            
+            //Prikaz obrnutog teksta
+            alert(obrnutiTekst);
+        }
+    </script>
+</body>
+</html>
