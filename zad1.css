@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#tree {
+    margin: 20px;
+}
+
+.node {
+    margin-left: 20px;
+}
+
+.toggle {
+    cursor: pointer;
+    color: rgb(135, 135, 137);
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.children {
+    display: none;
+}
+
+.item {
+    margin-left: 20px;
+    list-style-type: none;  /* ukida defaultne vrijednosti */
+}
+
+span {
+    cursor: pointer;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorijska vježba 4</title>
+</head>
+<body>
+
+    <h2>Proračun zapremine sfere</h2>
+    <form id="sphereForm">
+        <label for="radius">Radius</label><br>
+        <input type="number" id="radius" name="radius" required>
+        <br><br>
+
+        <label for="volume">Volume</label><br>
+        <input type="text" id="volume" name="volume" value="0.0000" readonly>
+        <br><br>
+
+        <button type="button" onclick="calculateVolume()">Calculate</button>
+    </form>
+
+    <script src="zapremina.js"></script>
+
+</body>
+</html>
