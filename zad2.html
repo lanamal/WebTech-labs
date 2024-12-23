@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <h1>Task Manager</h1>
+  
+  <form id="task-form">
+    <label for="id">ID:</label>
+    <input type="text" id="id" required>
+    <label for="naziv">Naziv:</label>
+    <input type="text" id="naziv" required><br>
+    <label for="opis">Opis:</label>
+    <input type="text" id="opis" required><br>
+    <button type="submit">Dodaj zadatak</button>
+  </form>
+  
+  <div class="task-list">
+    <h2>Lista zadataka:</h2>
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="zad2.js"></script>
+</body>
+</html>
