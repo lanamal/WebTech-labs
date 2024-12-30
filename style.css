@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  .tabs {
+    display: flex;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 10px;
+  }
+  
+  .tabs a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: blue;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    cursor: pointer;
+  }
+  
+  .tabs a.active {
+    background-color: #f1f1f1;
+    font-weight: bold;
+  }
+  
+  .content {
+    border: 1px solid #ccc;
+    padding: 15px;
+  }  
